@@ -1,17 +1,8 @@
 Welcome to the uml-sp wiki!
 
-# Introduction
+# Modeling with Scientific Profile
 
-UML2 SP is a object-oriented simulation language.
-
-# Documentation
-The PDF documentation for UML2 SP v1.0 is available here:
-
-# Tutorial
-There is a tutorial for beginners:
-
-# Installation
-StarUML use to install UML-profile
+The UML2 SP (UML Scientific Profile) developed for support Unified Process in simulation modeling. This variant UP named MSP (Modeling with Scientific Profile). 
 
 # Feedback
 The feedback is very welcome.
