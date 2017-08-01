@@ -15,6 +15,3 @@ Use Case Realization, Analysis Classes and Architecture is main artifacts Analys
 
 ### Design Model
 A Design Model is an artifact Design workflow.
-
-# Feedback
-The feedback is very welcome.
