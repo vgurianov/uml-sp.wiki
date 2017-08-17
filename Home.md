@@ -1,5 +1,3 @@
-Welcome to the uml-sp wiki!
-
 # Simulation with Scientific Profile
 
 The UML2 SP (UML Scientific Profile) developed for support Unified Process(UP) in simulation modeling. This variant UP named SSP (Simulation with Scientific Profile). The SSP methodology include Requirement, Analysis and Design workflow. We shall consider methods of workflows. 
