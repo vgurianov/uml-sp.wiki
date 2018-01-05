@@ -11,7 +11,7 @@ The SSP methodology include Requirement, Analysis and Design workflow.
 ## Status
 The UML2 SP tested on much simulation models. A part the models was published in scientific journals.
 The UML SP (2010) is obsolete version. It is based on UML 1.x and do not support now.
-The UML2 SP (2015) is based on UML 2.5 metamodel. First release publication at July 2017. Second release publication at Jun 2018, it is an actuale version.<br> 
+The UML2 SP (2015) is based on UML 2.5 metamodel. The first release was published in July 2017. The second release was published in January 2018, it is an actual version<br> 
 A description of the language and its documentation see on website https://vgurianov.github.io/uml-sp/.
 
 ## Copyrights
