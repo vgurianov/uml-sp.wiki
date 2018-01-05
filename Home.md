@@ -15,7 +15,7 @@ The UML2 SP (2015) is based on UML 2.5 metamodel.<br>
 The language can realization in UML-editors that support user UML-profiles. Now, the UML2 SP is implemented only in StarUML v.5.0 for Windows. The first release was published in July 2017. The second release was published in January 2018, it is an actual version.
 
 
-## Copyrights
+## Copyright
 Copyright (c) 2010-2018 Vasyliy I. Gurianov. All Rights reserved.<br>
 UML2 SP is an open source project, it is distributed under a [BSD 2-clause License](LICENSE).<br>
 The UML2 SP allows you to write perfect code for a software of simulation. We are searching for UML2 SP enthusiast joining our team!
