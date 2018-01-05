@@ -16,6 +16,6 @@ The language can realization in UML-editors that support user UML-profiles. Now,
 
 
 ## Copyrights
-Copyright (c) 2010-2018 Vasyliy I. Gurianov.
+Copyright (c) 2010-2018 Vasyliy I. Gurianov. All Rights reserved.<br>
 UML2 SP is an open source project, it is distributed under a [BSD 2-clause License](LICENSE).<br>
 The UML2 SP allows you to write perfect code for a software of simulation. We are searching for UML2 SP enthusiast joining our team!
