@@ -15,5 +15,5 @@ The UML2 SP is based on UML 2.5 metamodel. First release publication at July 201
 A description of the language and its documentation see on website https://vgurianov.github.io/uml-sp/.
 
 ## Copyrights
-UML2 SP is an open source project, it is distributed under a BSD 2-clause License.<br>
+UML2 SP is an open source project, it is distributed under a [BSD 2-clause License](LICENSE).<br>
 The UML2 SP allows you to write perfect code for a software of simulation. We are searching for UML2 SP enthusiast joining our team!
