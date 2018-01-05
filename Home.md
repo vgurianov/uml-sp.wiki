@@ -10,8 +10,7 @@ The SSP methodology include Requirement, Analysis and Design workflows.
 A description of the language, examples of using, and its documentation see on website https://vgurianov.github.io/uml-sp/.
 
 ## Status
-The UML2 SP tested on much simulation models. A part the models was published in scientific magazines.
-The UML SP (2010) is obsolete version. It is based on UML 1.x and do not support now.
+The UML2 SP tested on much simulation models. A part the models was published in scientific magazines. There are two variants of the language. The UML SP (2010) is obsolete version. It is based on UML 1.x and do not support now.
 The UML2 SP (2015) is based on UML 2.5 metamodel.<br> 
 The language can realization in UML-editors that support user UML-profiles. Now, the UML2 SP is implemented only in StarUML v.5.0 for Windows. The first release was published in July 2017. The second release was published in January 2018, it is an actual version.
 
