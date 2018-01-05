@@ -1,15 +1,18 @@
 # Simulation with Scientific Profile
 
-The UML2 SP (UML Scientific Profile) developed for support Unified Process(UP) in simulation modeling. This variant UP named SSP (Simulation with Scientific Profile). The SSP methodology include Requirement, Analysis and Design workflow. We shall consider methods of workflows. 
+## Motivation
+A software engineering process (SEP or SDP) defines the who, what, when and how of developing software.  The Unified Process or UP is an industry standard SEP from the creators of the UML.
+How to use UP for develop a simulation software?
 
-### Use Case Model
-A Use Case Models is an artifact Requirement workflow.This workflow define goals of simulation and functional requirements to a simulator.
+## Our approach
+We developed a special UML-profile for simulation is called UML2 SP. The UML2 SP (UML Scientific Profile) developed for support Unified Process (UP) in simulation modeling. This variant UP called SSP (Simulation with Scientific Profile). 
+The SSP methodology include Requirement, Analysis and Design workflow.  
 
-### Analyse Model
-Main artifacts Analysis workflow is a Use Case Realization, Analysis Classes and Architecture.<br>
-_Use Case Realization_. A Use Case Realization is result analysis use cases of Use-Case model. It is an algorithm of work of simulator.
+## Status
+The UML2 SP tested on much simulation models. A part the models was published in scientific journals.
+The UML SP is obsolete version. It is based on UML 1.x and do not support now.
+The UML2 SP is based on UML 2.5 metamodel. First release publication at July 2017. Second release publication at Dec 2017, it is an actuale version.
 
-_Analysis Classes._ An Analysis Classes develop on base Use Case Realization and display to Class Diagram.<br/><br/>
-
-### Design Model
-A Design Model is an artifact Design workflow. This model define a rules of software programming.
+## Copyrights
+UML2 SP is an open source project, it is distributed under a BSD 2-clause License.
+We are searching for UML2 SP enthusiast joining our team!
