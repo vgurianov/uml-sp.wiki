@@ -5,8 +5,8 @@ A software engineering process (SEP or SDP) defines the who, what, when and how 
 How to use UP for develop a simulation software?
 
 ## Our approach
-We developed a special UML-profile for simulation is called UML2 SP. The UML2 SP (UML Scientific Profile) developed for support Unified Process (UP) in simulation modeling. This variant UP called SSP (Simulation with Scientific Profile). 
-The SSP methodology include Requirement, Analysis and Design workflow.  
+We developed a special UML-profile for simulation is called UML2 SP. The UML2 SP (UML Scientific Profile) developed for support Unified Process in simulation modeling. This variant UP called SSP (Simulation with Scientific Profile). 
+The SSP methodology include Requirement, Analysis and Design workflows.  
 
 ## Status
 The UML2 SP tested on much simulation models. A part the models was published in scientific journals.
