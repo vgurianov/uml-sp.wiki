@@ -16,4 +16,4 @@ A description of the language and its documentation see on website https://vguri
 
 ## Copyrights
 UML2 SP is an open source project, it is distributed under a BSD 2-clause License.<br>
-We are searching for UML2 SP enthusiast joining our team!
+The UML2 SP allows you to write perfect code for a software of simulation. We are searching for UML2 SP enthusiast joining our team!
