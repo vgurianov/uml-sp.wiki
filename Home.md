@@ -1,7 +1,7 @@
 # Simulation with Scientific Profile
 
 ## Motivation
-A software engineering process (SEP or SDP) defines the who, what, when and how of developing software.  The Unified Process or UP is an industry standard SEP from the creators of the UML.
+A software engineering process (SEP or SDP) defines the who, what, when and how of developing software.  The Unified Process (UP) is an industry standard SEP from the creators of the UML.
 How to use UP for develop a simulation software?
 
 ## Our approach
