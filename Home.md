@@ -6,7 +6,7 @@ How to use UP for develop a simulation software?
 
 ## Our approach
 We developed a special UML-profile for simulation is called UML2 SP (UML Scientific Profile). The UML2 SP developed for support Unified Process in simulation modeling. This variant UP called SSP (Simulation with Scientific Profile). 
-The SSP methodology include Requirement, Analysis and Design workflows.   
+The SSP methodology include Requirement, Analysis, and Design workflows.   
 A description of the language, examples of using, and its documentation see on website https://vgurianov.github.io/uml-sp/.
 
 ## Status
